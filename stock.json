@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T20:35:47.582478+09:00",
+  "checked_at": "2026-12-02T20:41:09.968277+09:00",
   "departure_date": "2026-12-27",
   "departure": "博多",
   "destination": "釜山",
@@ -15,7 +15,7 @@
       "group": "pill-40",
       "status": "candidate",
       "selected": 2,
-      "remaining": 23,
+      "remaining": 21,
       "remaining_unit": "people",
       "capacity": null
     },
