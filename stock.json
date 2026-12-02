@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T23:06:05.264785+09:00",
+  "checked_at": "2026-12-02T23:10:53.065260+09:00",
   "departure_date": "2026-12-27",
   "departure": "博多",
   "destination": "釜山",
@@ -25,9 +25,9 @@
       "room": "2等寝台 インターネット割引運賃 ECONOMY BED Internet discount",
       "price": "15,000円",
       "group": "pill-40",
-      "status": "sold_out",
+      "status": "insufficient",
       "selected": 0,
-      "remaining": 0,
+      "remaining": 1,
       "remaining_unit": "people",
       "capacity": null
     },
