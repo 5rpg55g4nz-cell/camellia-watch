@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03T21:50:56.359512+09:00",
+  "checked_at": "2026-12-03T21:55:49.718344+09:00",
   "departure_date": "2026-12-27",
   "departure": "博多",
   "destination": "釜山",
@@ -97,9 +97,9 @@
       "room": "特等ツイン TWIN(3P)",
       "price": "25,000円",
       "group": "pill-other",
-      "status": "sold_out",
-      "selected": 0,
-      "remaining": 0,
+      "status": "candidate",
+      "selected": 2,
+      "remaining": 1,
       "remaining_unit": "rooms",
       "capacity": 3
     }
