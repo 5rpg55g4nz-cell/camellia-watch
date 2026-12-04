@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-04T14:54:12.228038+09:00",
+  "checked_at": "2026-12-04T15:04:08.564589+09:00",
   "departure_date": "2026-12-27",
   "departure": "博多",
   "destination": "釜山",
   "adults": 2,
-  "status": "candidate",
-  "available": null,
+  "status": "sold_out",
+  "available": false,
   "rooms": [
     {
       "id": "161",
@@ -25,9 +25,9 @@
       "room": "2等寝台 インターネット割引運賃 ECONOMY BED Internet discount",
       "price": "15,000円",
       "group": "pill-40",
-      "status": "candidate",
-      "selected": 2,
-      "remaining": 2,
+      "status": "sold_out",
+      "selected": 0,
+      "remaining": 0,
       "remaining_unit": "people",
       "capacity": null
     },
@@ -63,7 +63,7 @@
       "group": "pill-31",
       "status": "ineligible",
       "selected": 0,
-      "remaining": 1,
+      "remaining": 0,
       "remaining_unit": "rooms",
       "capacity": 5
     },
@@ -90,19 +90,7 @@
       "remaining": 0,
       "remaining_unit": "rooms",
       "capacity": 2
-    },
-    {
-      "id": "167",
-      "name": "特等ツイン TWIN(3P)",
-      "room": "特等ツイン TWIN(3P)",
-      "price": "25,000円",
-      "group": "pill-other",
-      "status": "candidate",
-      "selected": 2,
-      "remaining": 1,
-      "remaining_unit": "rooms",
-      "capacity": 3
     }
   ],
-  "message": "残席あり・大人2名の選択成功。最終予約可否は未確認"
+  "message": "大人2名で予約可能なプランなし"
 }
