@@ -1,96 +1,11 @@
 {
-  "checked_at": "2026-12-09T13:25:50.237867+09:00",
+  "checked_at": "2026-12-09T13:31:40.797898+09:00",
   "departure_date": "2026-12-27",
   "departure": "博多",
   "destination": "釜山",
   "adults": 2,
-  "status": "sold_out",
-  "available": false,
-  "rooms": [
-    {
-      "id": "161",
-      "name": "2等 インターネット割引運賃 Economy Internet discount",
-      "room": "2等 インターネット割引運賃 Economy Internet discount",
-      "price": "13,500円",
-      "group": "pill-40",
-      "status": "sold_out",
-      "selected": 0,
-      "remaining": 0,
-      "remaining_unit": "people",
-      "capacity": null
-    },
-    {
-      "id": "157",
-      "name": "2等寝台 インターネット割引運賃 ECONOMY BED Internet discount",
-      "room": "2等寝台 インターネット割引運賃 ECONOMY BED Internet discount",
-      "price": "15,000円",
-      "group": "pill-40",
-      "status": "sold_out",
-      "selected": 0,
-      "remaining": 0,
-      "remaining_unit": "people",
-      "capacity": null
-    },
-    {
-      "id": "164",
-      "name": "1等洋室C インターネット割引運賃 WESTERN(4P) Internet discount",
-      "room": "1等洋室C インターネット割引運賃 WESTERN(4P) Internet discount",
-      "price": "18,500円",
-      "group": "pill-33",
-      "status": "ineligible",
-      "selected": 0,
-      "remaining": 0,
-      "remaining_unit": "rooms",
-      "capacity": 4
-    },
-    {
-      "id": "163",
-      "name": "1等洋室B インターネット割引運賃 WESTERN(2P) Internet discount",
-      "room": "1等洋室B インターネット割引運賃 WESTERN(2P) Internet discount",
-      "price": "18,500円",
-      "group": "pill-32",
-      "status": "sold_out",
-      "selected": 0,
-      "remaining": 0,
-      "remaining_unit": "rooms",
-      "capacity": 2
-    },
-    {
-      "id": "162",
-      "name": "1等和室A インターネット割引運賃 JAPANESE BASIC Internet discount",
-      "room": "1等和室A インターネット割引運賃 JAPANESE BASIC Internet discount",
-      "price": "18,500円",
-      "group": "pill-31",
-      "status": "ineligible",
-      "selected": 0,
-      "remaining": 0,
-      "remaining_unit": "rooms",
-      "capacity": 5
-    },
-    {
-      "id": "165",
-      "name": "特等シングル SINGLE",
-      "room": "特等シングル SINGLE",
-      "price": "27,000円",
-      "group": "pill-other",
-      "status": "sold_out",
-      "selected": 0,
-      "remaining": 0,
-      "remaining_unit": "rooms",
-      "capacity": 1
-    },
-    {
-      "id": "166",
-      "name": "特等ツイン TWIN(2P)",
-      "room": "特等ツイン TWIN(2P)",
-      "price": "25,000円",
-      "group": "pill-other",
-      "status": "sold_out",
-      "selected": 0,
-      "remaining": 0,
-      "remaining_unit": "rooms",
-      "capacity": 2
-    }
-  ],
-  "message": "大人2名で予約可能なプランなし"
+  "status": "error",
+  "available": null,
+  "rooms": [],
+  "message": "Locator.wait_for: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\"table.table01 tr.plan\").first\n"
 }
