@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T20:06:19.691140+09:00",
+  "checked_at": "2026-12-16T20:10:59.872835+09:00",
   "departure_date": "2026-12-27",
   "departure": "博多",
   "destination": "釜山",
@@ -7,5 +7,5 @@
   "status": "error",
   "available": null,
   "rooms": [],
-  "message": "Locator.wait_for: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\"table.table01 tr.plan\").first\n"
+  "message": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.camellia-line.co.jp/rs/?country=1\nCall log:\n  - navigating to \"https://www.camellia-line.co.jp/rs/?country=1\", waiting until \"domcontentloaded\"\n"
 }
