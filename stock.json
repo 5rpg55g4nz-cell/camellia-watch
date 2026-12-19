@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-20T02:50:59.246634+09:00",
+  "checked_at": "2026-12-20T02:53:54.212018+09:00",
   "departure_date": "2026-12-27",
   "departure": "博多",
   "destination": "釜山",
@@ -7,5 +7,5 @@
   "status": "error",
   "available": null,
   "rooms": [],
-  "message": "Locator.wait_for: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\"table.table01 tr.plan\").first\n"
+  "message": "Page.wait_for_url: Timeout 30000ms exceeded.\n=========================== logs ===========================\nwaiting for navigation to \"**/idv/reservation**\" until \"load\"\n  navigated to \"chrome-error://chromewebdata/\"\n============================================================"
 }
